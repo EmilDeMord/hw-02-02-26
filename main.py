@@ -1,3 +1,3 @@
-name = input("Введите свое имя: ")
+number = int(input("Введите число: "))
 
-print(f"Привет {name}")
+print(f"Квадрат {number} -- {number**2}")
