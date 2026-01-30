@@ -1,7 +1,3 @@
-number = int(input('Введите любое число: '))
+name = input("Введите свое имя: ")
 
-if number % 2 == 1:
-    print("Не четное")
-elif number % 2 == 0:
-    print("Четное")
-    
+print(f"Привет {name}")
