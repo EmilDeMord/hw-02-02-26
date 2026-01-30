@@ -1,6 +1,4 @@
-age = int(input("Введите свой возраст: "))
+count = int(input("Введите число: "))
+word = input("Введите слово: ").strip()
 
-if age > 18:
-    print("Доступ разрешен")
-else:
-    print("Маловат еще")
+print(count * word)
