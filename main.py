@@ -1,3 +1,6 @@
-number = int(input("Введите число: "))
+age = int(input("Введите свой возраст: "))
 
-print(f"Квадрат {number} -- {number**2}")
+if age > 18:
+    print("Доступ разрешен")
+else:
+    print("Маловат еще")
