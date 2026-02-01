@@ -1,4 +1,2 @@
-while True:
-    word = input()
-    if "стоп" in word:
-        break
+num = int(input("enter num"))
+print(f"result is {num*10}")
