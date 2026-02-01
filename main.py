@@ -1,2 +1,8 @@
-for num in range(1, 11):
-    print(num * 2)
+mark = int(input("enter your mark"))
+
+if mark == 5:
+    print("perfect")
+elif mark == 4:
+    print("good")
+else:
+    print("not enough")
