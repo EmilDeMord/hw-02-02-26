@@ -1,5 +1,6 @@
-n = int(input("enter num"))
+n1 = int(input("first_num"))
+n2 = int(input("seconf_num"))
 
-while n>=0:
-    print(n)
-    n-=1
+average = (n1+n2)/2
+
+print(average)
