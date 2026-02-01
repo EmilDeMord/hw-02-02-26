@@ -1,4 +1,4 @@
-a = int(input("enter num"))
+num = int(input("enter num"))
 
-if a > 10 and a < 20:
-    print("IN diaposone")
+if not num != 0:
+    print("Это ноль")
