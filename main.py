@@ -1,7 +1,3 @@
-num = int(input("enter num"))
-final = 0
-
-for num in range(1, num+1):
-    final += num
-
-print(final)
+for num in range(1, 11):
+    if num % 2 == 0:
+        print(num)
