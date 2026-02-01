@@ -1,6 +1,4 @@
-n1 = int(input("enter n1"))
-n2 = int(input("enter n2"))
-n3 = int(input("enter n3"))
+n = int(input("enter n"))
 
-if n1 == 7 or n2 == 7 or n3 ==7:
-    print("all okay")
+if n%2 == 0 and n%5 ==0:
+    print("подходит")
