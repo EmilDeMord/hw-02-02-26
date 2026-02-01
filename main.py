@@ -1,4 +1,2 @@
-num = int(input("enter num"))
-
-if not num != 0:
-    print("Это ноль")
+for num in range(1, 11):
+    print(num * 2)
