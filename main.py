@@ -1,2 +1,5 @@
-num = int(input("enter num"))
-print(f"result is {num*10}")
+str = input("enter smth")
+if str == "":
+    print("pusto")
+else:
+    print("text est")
