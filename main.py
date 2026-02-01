@@ -1,8 +1,2 @@
-mark = int(input("enter your mark"))
-
-if mark == 5:
-    print("perfect")
-elif mark == 4:
-    print("good")
-else:
-    print("not enough")
+for num in range(6, 0, -1):
+    print(num)
