@@ -1,3 +1,5 @@
-word = input("enter word")
+w = input("enter w").lower()
 
-print(f"первая буква:{word[0]}")
+if w[1] == "а":
+    print("Начинается на А")
+
