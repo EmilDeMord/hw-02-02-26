@@ -1,6 +1,4 @@
-n1 = int(input("first_num"))
-n2 = int(input("seconf_num"))
+user = input("enter username")
 
-average = (n1+n2)/2
-
-print(average)
+if user != "admin":
+    print("доступ запрещен")
