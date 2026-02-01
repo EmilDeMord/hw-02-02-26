@@ -1,5 +1,5 @@
-num1 = int(input("first num"))
-num2 = int(input("second num"))
+n = int(input("enter num"))
 
-if num1>0 and num2>0:
-    print(num1*num2)
+while n>=0:
+    print(n)
+    n-=1
