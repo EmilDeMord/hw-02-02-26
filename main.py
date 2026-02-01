@@ -1,5 +1,6 @@
-w = input("enter w").lower()
+n = int(input("enter n"))
 
-if w[1] == "а":
-    print("Начинается на А")
-
+if n == 7:
+    print("счастливое число")
+else:
+    print("обычное число")
