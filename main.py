@@ -1,4 +1,4 @@
-a = int(input("Первое число"))
-b = int(input("Second num"))
+a = int(input("enter num"))
 
-print(f"sum of {a} and {b} equal {a+b}")
+if a > 10 and a < 20:
+    print("IN diaposone")
