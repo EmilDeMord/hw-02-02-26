@@ -1,4 +1,3 @@
-n = int(input("enter n"))
+word = input("enter word")
 
-if n%2 == 0 and n%5 ==0:
-    print("подходит")
+print(f"первая буква:{word[0]}")
