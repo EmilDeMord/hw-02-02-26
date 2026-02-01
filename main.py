@@ -1,7 +1,5 @@
-num = input("Введите число: ")
-if num[0] == "-":
-    print("Минус")
-elif num[0] == "0":
-    print("Ноль")
+string = input("Введите строку: ")
+if string == "python123":
+    print("Верно")
 else:
-    print("Плюс")
+    print("Ошибка 123")
