@@ -1,5 +1,4 @@
-string = input("Введите строку: ")
-if string == "python123":
-    print("Верно")
-else:
-    print("Ошибка 123")
+a = 1
+while a != 6:
+    print(a)
+    a += 1
