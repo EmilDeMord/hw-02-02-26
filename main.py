@@ -1,4 +1,7 @@
 num = int(input("enter num"))
+final = 0
 
-if num%3 == 0:
-    print("yes")
+for num in range(1, num+1):
+    final += num
+
+print(final)
