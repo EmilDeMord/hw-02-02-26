@@ -1,4 +1,4 @@
-a = 1
-while a != 6:
-    print(a)
-    a += 1
+a = int(input("Первое число"))
+b = int(input("Second num"))
+
+print(f"sum of {a} and {b} equal {a+b}")
